@@ -61,7 +61,7 @@
       bindings = <
       &kp PSCRN     &none         &kp C_VOL_DN  &kp C_VOL_UP  &none      &trans     &trans     &trans     &trans     &trans
       &kp LA(PSCRN) &none         &kp C_BRI_UP  &kp C_BRI_DN  &kp C_STOP &trans     &kp LSHFT  &kp LCTRL  &kp LALT  &kp LGUI
-      &none         &kp C_PREV    &kp C_NEXT    &kp C_PP      &none      &none      &none      &trans     &kp RALT
+      &none         &kp C_PREV    &kp C_NEXT    &kp C_PP      &none      &none      &none      &trans     &kp RALT  &none
                                                 &trans        &trans     &trans     &trans
       >;
     };

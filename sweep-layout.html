@@ -204,7 +204,7 @@
         rows: [
           [K("PrtSc"), E(), K("Vol−"), K("Vol+"), E(), E(), E(), E(), E(), E()],
           [K("⌥PrtSc"), E(), K("Bri+"), K("Bri−"), K("Stop"), E(), K("⇧", null, "mod"), K("⌃", null, "mod"), K("⌥", null, "mod"), K("⌘", null, "mod")],
-          [E(), K("⏮"), K("⏭"), K("⏯"), E(), E(), E(), E(), K("AltGr", null, "mod")],
+          [E(), K("⏮"), K("⏭"), K("⏯"), E(), E(), E(), E(), K("AltGr", null, "mod"), E()],
           [T("(hold)"), T("(hold)"), T("MEDIA"), T("(hold)")],
         ],
       },
@@ -222,7 +222,7 @@
         rows: [
           [K("!"), K("@"), K("#"), K("$"), K("%"), K("^"), K("&"), K("*"), K(";"), K(":")],
           [K("¿"), E(), K("`"), K("'"), K('"'), E(), K("⇧", null, "mod"), K("⌃", null, "mod"), K("⌥", null, "mod"), K("⌘", null, "mod")],
-          [E(), K("?"), K("€"), K("\\"), E(), E(), E(), E(), K("AltGr", null, "mod"), E()],
+          [E(), K("?"), K("@"), K("\\"), E(), E(), E(), E(), K("AltGr", null, "mod"), E()],
           [T("SYM"), T("(hold)"), T("(hold)"), T("(hold)")],
         ],
       },
@@ -247,14 +247,14 @@
     };
 
     const combos = [
-      ["X+C", "Z"],
-      ["C+V", "V"],
-      ["W+F", "Q"],
-      ["F+P", "J"],
-      ["H+,", "M"],
-      [",+.", "/"],
-      ["R+T / U+I", "( )"],
-      ["R+S / I+E", "[ ]"],
+      ["R+T / N+I", "( )"],
+      ["R+S / E+I", "[ ]"],
+      ["M+,+.", ";"],
+      ["Y+⌫", ":"],
+      ["L+U", "'"],
+      ["U+Y", "`"],
+      ["SYM: F+P", "!"],
+      ["SYM: N+E+I", "Enter"],
       ["FUN: ,+.", "BT CLR"],
       ["FUN: G+J", "bootloader"],
     ];
