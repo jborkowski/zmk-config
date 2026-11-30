@@ -48,7 +48,7 @@
     COMBO(v,      &kp V,         LB2 LB1,     DEF ,      40,  50)
     #endif
 
-    #ifdef KYRIA
+    #if defined(KYRIA) || defined(SWEEP)
     COMBO(studiounlock, &studio_unlock,   RT0 RT1 RT2,     DEF, 100, 500)
     #endif
   };
