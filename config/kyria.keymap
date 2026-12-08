@@ -48,7 +48,7 @@
       bindings = <
       &none &trans        &trans        &trans         &trans         &kp U_PST                                &kp U_RDO     &none          &kp U_CPY      &kp U_CUT        &kp U_UND    &none
       &none &kp LGUI      &kp LALT      &kp LCTRL      &kp LSHFT      &trans                                   &trans        &kp LEFT       &kp DOWN       &kp UP           &kp RIGHT    &none
-      &none &trans        &kp RALT      &trans         &none          &none            &none &none &none &none &none         &kp PG_DN      &kp PG_UP      &kp END          &none        &none  
+      &none &trans        &kp RALT      &trans         &none          &none            &none &none &none &none &none         &kp LA(LS(FSLH)) &kp LG(LS(J))  &kp LG(LS(K))    &kp LG(LS(L)) &none  
                                         &none &none    &trans         &trans                 &none &none       &trans        &trans    &none &none
       >;
     };
